@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黄嘉坪 - AIGC全栈设计负责人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', '思源黑体', sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 2rem;
+        }
+        .resume-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            overflow: hidden;
+        }
+        /* 左侧栏 */
+        .sidebar {
+            background-color: #1a5319;
+            color: white;
+            padding: 2rem;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 1.5rem;
+            display: block;
+            border: 3px solid white;
+        }
+        .name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        .title {
+            font-size: 1rem;
+            text-align: center;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+        }
+        .contact-item svg {
+            margin-right: 0.8rem;
+            width: 16px;
+            height: 16px;
+        }
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+        }
+        .skill-item {
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+        }
+        /* 右侧主栏 */
+        .main-content {
+            padding: 2rem;
+        }
+        .core-competence {
+            background-color: #f0f8f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        .core-competence h2 {
+            color: #1a5319;
+            margin-bottom: 1rem;
+        }
+        .core-competence ul {
+            list-style-type: none;
+        }
+        .core-competence li {
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+        .work-experience {
+            margin-bottom: 2rem;
+        }
+        .company {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1a5319;
+            margin-bottom: 0.5rem;
+        }
+        .position {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+        .time {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 1.5rem;
+        }
+        .project {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+            border-left: 3px solid #1a5319;
+        }
+        .project h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        .project p {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+            color: #555;
+        }
+        .highlight {
+            color: #1a5319;
+            font-weight: 600;
+        }
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .resume-container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                padding: 1.5rem;
+            }
+            .main-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 左侧栏 -->
+        <div class="sidebar">
+            <img src="https://via.placeholder.com/120" alt="黄嘉坪" class="avatar">
+            <h1 class="name">黄嘉坪</h1>
+            <p class="title">AIGC全栈设计负责人</p>
+            
+            <div class="contact-info">
+                <div class="section-title">联系方式</div>
+                <div class="contact-item">
+                    <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.01.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.2c.28-.26.36-.66.25-1.01C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM5.03 5h1.5c.07.88.22 1.75.45 2.58l-1.2 1.2c-.41-1.2-.67-2.47-.75-3.78zM19 18.97c-1.31-.08-2.59-.35-3.8-.75l1.2-1.2c.85.24 1.72.39 2.6.45v1.5z"/></svg>
+                    13435103050
+                </div>
+                <div class="contact-item">
+                    <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    keleclicken@163.com
+                </div>
+                <div class="contact-item">
+                    <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    深圳·宝安
+                </div>
+            </div>
+            
+            <div class="skills">
+                <div class="section-title">技能矩阵</div>
+                <div class="skill-item"><strong>AIGC全栈能力</strong></div>
+                <div class="skill-item">Stable Diffusion、Sora、Claude、提示词工程</div>
+                <div class="skill-item"><strong>3D设计核心</strong></div>
+                <div class="skill-item">Blender、KeyShot、Cinema 4D、Rhino</div>
+                <div class="skill-item"><strong>平面与后期</strong></div>
+                <div class="skill-item">Photoshop、Figma、After Effects</div>
+                <div class="skill-item"><strong>管理与流程</strong></div>
+                <div class="skill-item">团队搭建、供应商管理、SOP制定</div>
+                <div class="skill-item"><strong>外语能力</strong></div>
+                <div class="skill-item">英语六级，可独立阅读英文技术文档</div>
+            </div>
+        </div>
+        
+        <!-- 右侧主栏 -->
+        <div class="main-content">
+            <div class="core-competence">
+                <h2>核心竞争力</h2>
+                <ul>
+                    <li><span class="highlight">AIGC技术落地</span>：深耕AI+3D全栈设计，自研8款自动化工具，推动团队从传统渲染向AIGC转型，核心环节效率最高提升90%，年度降本超50万元。</li>
+                    <li><span class="highlight">团队管理赋能</span>：从0到1搭建/优化3支设计团队（累计28人），打造“精兵模式”实现人效提升92%，搭建30家分级供应商体系，实现外包成本下降25%。</li>
+                    <li><span class="highlight">全链路业务闭环</span>：覆盖3D渲染、AIGC创作、流程体系搭建、质量管控全流程，主导安克创新Prime系列等核心产品视觉落地，支撑年销数十亿级项目交付。</li>
+                </ul>
+            </div>
+            
+            <div class="work-experience">
+                <h3 class="company">安克创新科技股份有限公司</h3>
+                <p class="position">3D团队负责人 / AIGC全栈设计师</p>
+                <p class="time">2021.03 - 至今</p>
+                
+                <div class="project">
+                    <h4>AIGC全栈转型项目（2025）</h4>
+                    <p><strong>目标</strong>：应对业务激增，解决传统3D渲染周期长、成本高的痛点，推动团队AI化转型。</p>
+                    <p><strong>行动</strong>：牵头引入Stable Diffusion/KeyShot/AIGC工作流，自研8款AI自动化工具（含渲染、修图、素材生成）；重构团队分工，将11人团队优化为4人精兵组，推行“AIGC+人工精修”模式。</p>
+                    <p><strong>结果</strong>：项目交付周期从15天压缩至3天，<span class="highlight">核心环节效率提升90%</span>；年度外包成本下降25%，减少配套资源费用支出50%，<span class="highlight">累计降本超50万元</span>；成功完成系列AIGC全栈平面物料设计，支撑Prime系列等关键战役落地。</p>
+                </div>
+                
+                <div class="project">
+                    <h4>供应商体系与质量管控搭建（2024）</h4>
+                    <p><strong>目标</strong>：解决多项目并行下的交付质量与效率问题，建立标准化管控体系。</p>
+                    <p><strong>行动</strong>：主导AIGC分级供应商体系搭建，筛选30家优质供应商并制定分级考核标准；建立全流程质量审核单轨制，牵头AIGC短视频产品出海项目。</p>
+                    <p><strong>结果</strong>：部门报废量压降至0，供应商交付合格率提升至98%；团队人均产出提升143%，年度可视化制作支出减少72万元。</p>
+                </div>
+            </div>
+            
+            <div class="work-experience">
+                <h3 class="company">广州讯迪电子科技有限公司</h3>
+                <p class="position">团队负责人 / 流程体系搭建者</p>
+                <p class="time">2019.01 - 2021.02</p>
+                
+                <div class="project">
+                    <h4>从0到1搭建高效渲染团队</h4>
+                    <p>组建并带领15人设计团队，重构传统制图流程，推动由纯建模渲染向数字化制图转型，<span class="highlight">制作效率提升40%</span>，人力成本降低20%。</p>
+                </div>
+                
+                <div class="project">
+                    <h4>行业标准化体系制定</h4>
+                    <p>主导制定3C数码配件物料标准，成为电商3C领域标杆；搭建内部知识共享体系，推动跨部门协作效率提升35%。</p>
+                </div>
+            </div>
+            
+            <div class="education">
+                <h3 class="company">教育背景</h3>
+                <p class="position">XX大学 | 都市园艺 | 本科</p>
+                <p class="time">（请补充毕业时间）</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
